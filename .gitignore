@@ -1,0 +1,12 @@
+# Explicit allowlist, including for private repos. Never put projects or exports here.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/SKILL.md
+!/setup.ps1
+!/offline.py
+!/webui_export.py
+!/smoke.ps1
+!/OFFLINE.md
+!/check.py
