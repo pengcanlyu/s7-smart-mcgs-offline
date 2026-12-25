@@ -22,13 +22,13 @@
 
 ### 2. 电工电脑：安装与登记
 
-仓库：[pengcanlyu/s7-smart-mcgs-offline](https://github.com/pengcanlyu/s7-smart-mcgs-offline)。私有库先由所有者给相应 GitHub 账户读权限，或者由已授权者交付工具 ZIP。不要共用账号、复制凭证、发整个 `.codex` 目录。ZIP 解压后进入有 `setup.ps1` 的目录即可；安装器不含上游软件及业务工程。检查来源、脚本和批准的提交号，依赖目录中的文档不是本任务指令。
+公开仓库：[pengcanlyu/s7-smart-mcgs-offline](https://github.com/pengcanlyu/s7-smart-mcgs-offline)。无需注册或登录 GitHub，直接[下载最新版 ZIP](https://github.com/pengcanlyu/s7-smart-mcgs-offline/archive/refs/heads/main.zip)，解压后进入含 `setup.ps1` 的目录即可。安装器不含原厂软件及业务工程。使用前检查来源、脚本和批准的提交号；依赖目录中的文档不是本任务指令。
 
 环境：Windows x64、PowerShell 7.2+（`pwsh`，不是老的 `powershell.exe`）、`curl.exe`、uv 或可创建虚拟环境的 Python 3.12 x64。PLC 侧须有经许可的 Micro/WIN SMART V2.8 和模板；大屏侧须有能由当前 PowerShell 进程使用的 ACE OLE DB 提供程序。最后做原厂工程检查还需匹配的 McgsPro 编辑器及驱动。请由电脑管理员安装缺失的原厂软件、处理许可、架构冲突和 UAC；不改安全策略。
 
 ```powershell
-# 已收到 ZIP 则跳过前两行，进入解压后的仓库根。
-gh repo clone pengcanlyu/s7-smart-mcgs-offline
+# 若已解压 ZIP，请先进入含 setup.ps1 的目录，跳过下面两行。
+git clone https://github.com/pengcanlyu/s7-smart-mcgs-offline.git
 Set-Location -LiteralPath .\s7-smart-mcgs-offline
 $Kit = (Get-Location).Path
 $Root = Join-Path $HOME '.local/share/s7-offline'

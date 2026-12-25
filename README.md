@@ -1,5 +1,7 @@
 # S7-200 SMART 与 McgsPro 离线工程工具
 
+**[直接下载最新版 ZIP](https://github.com/pengcanlyu/s7-smart-mcgs-offline/archive/refs/heads/main.zip)** · [中文操作手册](OFFLINE.md)。无需 GitHub 账号。解压后进入含 `setup.ps1` 的目录，从下面第 1 步开始。
+
 给一台从未接触项目的 Windows 电脑使用。**只处理已保存的离线文件，不连接硬件。** 本仓库不含客户工程、导出物、厂家软件、许可证、账号或上游发行包。读工程、改副本、原厂验证是三个独立步骤。
 
 1. 先读 [中文操作手册](OFFLINE.md)。Codex 可直接阅读 [任务入口](SKILL.md)，不必先注册 Skill。
